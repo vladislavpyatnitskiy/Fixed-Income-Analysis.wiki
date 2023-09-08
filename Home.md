@@ -8,12 +8,12 @@ Welcome to the Fixed-Income-Analysis wiki!
 
 # 2. Bond Pricing Change Assessment
 
-## Duration
+## 2.1 Duration
 
-## Modified Duration
+## 2.2 Modified Duration
 
-## Convexity
+## 2.3 Convexity
 
-# Risk Management in Fixed Income Analysis
+# 3. Risk Management in Fixed Income Analysis
 
-## Value-at-Risk for Fixed Income instruments
+## 3.1 Value-at-Risk for Fixed Income instruments
