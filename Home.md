@@ -1,6 +1,6 @@
 Welcome to the Fixed-Income-Analysis wiki!
 
-# 1. Bond Calculation formula
+# 1. Bond Pricing
  
 ## 1.1 Original Bond Calculation
 
