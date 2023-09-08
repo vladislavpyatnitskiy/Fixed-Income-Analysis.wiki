@@ -1,12 +1,12 @@
 Welcome to the Fixed-Income-Analysis wiki!
 
-# Bond Calculation formula
+# 1. Bond Calculation formula
  
-## Original Bond Calculation
+## 1.1 Original Bond Calculation
 
-## Calculation via exponent
+## 1.2 Calculation via exponent
 
-# Bond Pricing Change Assessment
+# 2. Bond Pricing Change Assessment
 
 ## Duration
 
