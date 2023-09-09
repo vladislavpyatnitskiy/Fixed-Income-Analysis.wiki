@@ -14,9 +14,15 @@ Welcome to the Fixed-Income-Analysis wiki!
 
 ## 2.1 Duration
 
+The measure identifying the period of bond's payback.
+
 ## 2.2 Modified Duration
 
+The drawback of the modified duration is the assumption that bond's relationship between yield and price is linear what is possible when yield change is small. The method is not relevant and reliable when yield changes are huge.
+
 ## 2.3 Convexity
+
+More advanced and accurate method to evaluate bond's sensibility to price change. It assumes that a relationship between yield and price is inverse proportional. 
 
 • My R script: https://github.com/vladislavpyatnitskiy/Fixed-Income-Analysis/blob/main/Bond%20Calculators/Duration%20Calculator.R
 
