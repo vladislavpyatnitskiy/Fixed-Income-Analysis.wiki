@@ -29,3 +29,7 @@ More advanced and accurate method to evaluate bond's sensibility to price change
 # 3. Risk Management in Fixed Income Analysis
 
 ## 3.1 Value-at-Risk for Fixed Income instruments
+
+# References
+
+Hull, John (2012). Options, futures, and other derivatives. Boston :Prentice Hall,
