@@ -32,6 +32,6 @@ More advanced and accurate method to evaluate bond's sensibility to price change
 
 # References
 
-Hull, John (2012). Options, futures, and other derivatives. Boston :Prentice Hall,
-
 Hull, J.C. (2012) Risk Management and Financial Institutions. 3rd edn. John Wiley &Sons.
+
+Hull, J.C. (2015). Options, futures, and other derivatives. Boston :Prentice Hall,
