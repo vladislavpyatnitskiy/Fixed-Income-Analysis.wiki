@@ -16,9 +16,13 @@ Welcome to the Fixed-Income-Analysis wiki!
 
 The measure identifying the period of bond's payback.
 
+• My R script: https://github.com/vladislavpyatnitskiy/Fixed-Income-Analysis/blob/main/Bond%20Calculators/Duration%20Calculator.R
+
 ## 2.2 Modified Duration
 
 The drawback of the modified duration is the assumption that bond's relationship between yield and price is linear what is possible when yield change is small. The method is not relevant and reliable when yield changes are huge.
+
+• My R script: added in duration script above. 
 
 ## 2.3 Convexity
 
