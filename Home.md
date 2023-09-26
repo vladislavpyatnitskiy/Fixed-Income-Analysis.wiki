@@ -14,6 +14,8 @@ Welcome to the Fixed-Income-Analysis wiki!
 
 ## 2.1 Duration
 
+![](https://github.com/vladislavpyatnitskiy/Fixed-Income-Analysis/blob/main/Duration%20Plot.jpeg?raw=true)
+
 The measure identifying the period of bond's payback.
 
 • My R script: https://github.com/vladislavpyatnitskiy/Fixed-Income-Analysis/blob/main/Bond%20Calculators/Duration%20Calculator.R
