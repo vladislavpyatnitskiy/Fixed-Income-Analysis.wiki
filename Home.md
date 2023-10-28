@@ -38,6 +38,8 @@ More advanced and accurate method to evaluate bond's sensibility to price change
 
 Value-at-Risk is mostly calculated using returns of the asset. However, bonds have two parameters that might constantly change like price and rate. Classic VaR is applied for calculation using price value, whereas VaR for rate is calculated differently.
 
+• My R script: https://github.com/vladislavpyatnitskiy/Fixed-Income-Analysis/blob/main/Bond%20Calculators/VaR%20via%20Duration.R
+
 # References
 
 Hull, J.C. (2012) Risk Management and Financial Institutions. 3rd edn. John Wiley &Sons.
